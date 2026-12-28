@@ -23,7 +23,7 @@ Buka GitHub, ketuk **New repository**, beri nama bebas (misalnya `apk-ku`), lalu
    ```
    Tanda `/` otomatis membuat folder.
 3. Tempel seluruh isi file `apk.yml` dari tutorial ini.
-yml```
+```yml
    # INI HANYA CONTOH
 
 name: Bangun APK
